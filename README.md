@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="HabitWall: Build streaks. Stay consistent. Keep it private." width="100%">
+  <img src="assets/banner.svg" alt="HabitWall: Track habits. Build streaks. Live wallpapers." width="100%">
 </p>
 
 <p align="center">
@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/theyogeshji/HabitWall/releases/latest">Download APK</a> ·
+  <a href="#preview">Preview</a> ·
   <a href="#install">Install</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="PRIVACY.md">Privacy</a> ·
@@ -28,6 +29,17 @@
 
 You can also browse earlier versions on the [Releases page](https://github.com/theyogeshji/HabitWall/releases).
 
+## Preview
+
+<p align="center">
+  <img src="assets/preview-today.jpg" alt="HabitWall Today screen" width="260">&nbsp;&nbsp;&nbsp;
+  <img src="assets/preview-wallpapers.png" alt="Sky Fade, Cobalt, Frost, and Deep Navy wallpaper styles" width="520">
+</p>
+
+<p align="center">
+  <img src="assets/preview-classic.png" alt="Classic year dots, month dots, and 100-day challenge wallpapers" width="680">
+</p>
+
 ## Features
 
 | Feature | What it does |
@@ -37,7 +49,7 @@ You can also browse earlier versions on the [Releases page](https://github.com/t
 | Reminders & recaps | Evening reminder notification with **Done** buttons, plus a Sunday weekly recap notice |
 | Rest days | Take planned breaks while keeping your streak safe |
 | Milestones | Celebrations at 7, 14, 30, 50, 100, 200, and 365 days |
-| Live wallpapers | Four blue-and-white styles (**Sky Fade**, **Cobalt**, **Frost**, **Deep Navy**) that refresh after midnight |
+| Live wallpapers | Four blue-and-white styles (**Sky Fade**, **Cobalt**, **Frost**, **Deep Navy**) plus classic dot walls, refreshed after midnight |
 | Backup & restore | Manage your profile, backup/restore, security, appearance, and notifications from the **Me** page |
 
 ## Install
