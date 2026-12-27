@@ -32,12 +32,8 @@ You can also browse earlier versions on the [Releases page](https://github.com/t
 ## Preview
 
 <p align="center">
-  <img src="assets/preview-today.jpg" alt="HabitWall Today screen" width="260">&nbsp;&nbsp;&nbsp;
-  <img src="assets/preview-wallpapers.png" alt="Sky Fade, Cobalt, Frost, and Deep Navy wallpaper styles" width="520">
-</p>
-
-<p align="center">
-  <img src="assets/preview-classic.png" alt="Classic year dots, month dots, and 100-day challenge wallpapers" width="680">
+  <img src="assets/preview-today.jpg" alt="HabitWall Today screen" width="280">&nbsp;&nbsp;&nbsp;
+  <img src="assets/preview-me.jpg" alt="HabitWall Me screen" width="280">
 </p>
 
 ## Features
